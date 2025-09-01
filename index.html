@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Materiales El Satélite</title>
+    <!-- Fuente de Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Montserrat:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        /* Tipografía y colores */
+        body {
+            font-family: 'Roboto', sans-serif;
+            background-color: #f4f4f4;
+            color: #333;
+            margin: 0;
+        }
+
+        header {
+            background: linear-gradient(135deg, #7ebeef, #0938ae); /* degradado atractivo */
+            color: white;
+            padding: 20px 10px;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        header h1 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            text-shadow: 1px 1px 3px rgba(0,0,0,0.2);
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            color: rgb(0, 0, 0);
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 1.1rem;
+            padding: 8px 15px;
+            border-radius: 5px;
+            transition: all 0.3s ease;
+        }
+
+        nav a:hover {
+            background-color: rgba(255,255,255,0.2);
+            color: #000000;
+            transform: scale(1.05);
+        }
+
+        /* Opcional: estilo general de la página */
+        section {
+            padding: 30px 40px;
+            max-width: 1800px;
+            margin: auto;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Materiales El Satélite</h1>
+        <nav>
+            <a href="#productos">Productos</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+    </header>
+
+
+    <!-- Carrusel -->
+    <section class="carrusel">
+        <div class="slides">
+            <img src="images/imagen1.jpg" alt="Material 1" class="active">
+            <img src="images/imagen2.jpg" alt="Material 2">
+            <img src="images/imagen3.jpg" alt="Material 3">
+        </div>
+        <button class="prev">&#10094;</button>
+        <button class="next">&#10095;</button>
+    </section>
+
+    <!-- Sección de productos -->
+<section id="productos" class="productos">
+    <div class="producto">
+        <img src="images/imagen1.jpg" alt="Cemento">
+        <div class="info">
+            <h3>Block</h3>
+            <!-- Botón que lleva a otra pantalla -->
+            <button onclick="window.location.href='block.html'">Ver</button>
+        </div>
+    </div>
+</section>
+
+
+        <div class="producto">
+            <img src="images/imagen2.jpg" alt="Ladrillos">
+            <div class="info">
+                <h3>Ladrillos</h3>
+                <p>Ladrillos resistentes y duraderos.</p>
+                <button onclick="mostrarApartados(this)">Ver</button>
+                <div class="grid-apartados">
+                    <div>Ladrillo 1</div>
+                    <div>Ladrillo 2</div>
+                    <div>Ladrillo 3</div>
+                    <div>Ladrillo 4</div>
+                    <div>Ladrillo 5</div>
+                    <div>Ladrillo 6</div>
+                    <div>Ladrillo 7</div>
+                    <div>Ladrillo 8</div>
+                    <div>Ladrillo 9</div>
+                    <div>Ladrillo 10</div>
+                    <div>Ladrillo 11</div>
+                    <div>Ladrillo 12</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección contacto -->
+    <section id="contacto" class="contacto">
+        <h2>Contacto</h2>
+        <form>
+            <input type="text" placeholder="Nombre" required>
+            <input type="email" placeholder="Correo" required>
+            <textarea placeholder="Mensaje" required></textarea>
+            <button type="submit">Enviar</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 ConstruMateriales. Todos los derechos reservados.</p>
+    </footer>
+
+    <script>
+        // Función para mostrar u ocultar apartados
+        function mostrarApartados(boton) {
+            let apartados = boton.nextElementSibling;
+            apartados.classList.toggle("activo");
+        }
+    </script>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

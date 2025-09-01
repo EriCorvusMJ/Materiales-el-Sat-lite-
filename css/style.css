@@ -1,0 +1,477 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+/* Header */
+header {
+  background: #333;
+  color: #fff;
+  padding: 15px;
+  text-align: center;
+}
+
+header nav a {
+  color: #fff;
+  margin: 0 10px;
+  text-decoration: none;
+}
+
+header nav a:hover {
+  text-decoration: underline;
+}
+
+/* Carrusel */
+.carrusel {
+  max-width: 700px;
+  margin: 20px auto;
+  position: relative;
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+.carrusel .slides {
+  position: relative;
+  width: 100%;
+  height: 300px;
+}
+
+.carrusel img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  position: absolute;
+  top: 0;
+  left: 0;
+  opacity: 0;
+  transition: opacity 0.8s ease;
+}
+
+.carrusel img.active {
+  opacity: 1;
+  position: relative;
+}
+
+/* Botones de carrusel */
+.carrusel button {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(0,0,0,0.6);
+  border: none;
+  color: white;
+  font-size: 24px;
+  padding: 8px;
+  cursor: pointer;
+  border-radius: 50%;
+  z-index: 10;
+}
+
+.carrusel .prev { left: 10px; }
+.carrusel .next { right: 10px; }
+
+/* Productos */
+.productos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+.producto {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  overflow: hidden;
+  text-align: center;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.producto img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.producto .info {
+  padding: 15px;
+}
+
+.producto button {
+  margin-top: 10px;
+  padding: 8px 15px;
+  background: #333;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.producto button:hover {
+  background: #555;
+}
+
+/* Contacto */
+.contacto {
+  padding: 20px;
+  background: #f4f4f4;
+}
+
+.contacto form {
+  max-width: 500px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.contacto input,
+.contacto textarea,
+.contacto button {
+  padding: 10px;
+  font-size: 16px;
+}
+
+footer {
+  text-align: center;
+  padding: 15px;
+  background: #333;
+  color: #fff;
+}
+
+/* 📱 Responsivo */
+@media (max-width: 768px) {
+  .carrusel {
+    height: 200px;
+  }
+  .carrusel .slides {
+    height: 200px;
+  }
+  .carrusel img {
+    height: 200px;
+  }
+}
+
+/* 🔹 Cuadros de apartados */
+.grid-apartados {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 columnas */
+  gap: 20px;
+  max-width: 1000px;
+  margin: 30px auto;
+  padding: 20px;
+}
+
+.grid-apartados .item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 10px;
+  box-shadow: 0px 2px 5px rgba(0,0,0,0.1);
+}
+
+.grid-apartados .item img {
+  width: 100%;
+  max-width: 200px;
+  height: auto;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+.grid-apartados .item button {
+  padding: 8px 15px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.grid-apartados .item button:hover {
+  background-color: #0056b3;
+}
+/* 🔹 Cuadros de apartados */
+.grid-apartados {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 columnas */
+  gap: 25px; /* un poco más de separación */
+  max-width: 1100px; /* cuadros más grandes */
+  margin: 30px auto;
+  padding: 20px;
+}
+
+.grid-apartados .item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 12px; /* bordes un poco más redondeados */
+  padding: 15px; /* más espacio interno */
+  box-shadow: 0 4px 8px rgba(0,0,0,0.15); /* sombra más marcada */
+}
+
+.grid-apartados .item img {
+  width: 100%;
+  max-width: 250px; /* imágenes más grandes */
+  height: 180px; /* altura uniforme */
+  object-fit: cover; /* ajusta sin deformar */
+  border-radius: 10px;
+  margin-bottom: 12px;
+}
+
+.grid-apartados .item button {
+  padding: 10px 18px; /* botón más grande */
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.grid-apartados .item button:hover {
+  background-color: #0056b3;
+}
+/* 🔹 Cuadros de apartados más grandes y casi pegados */
+.grid-apartados {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 columnas */
+  gap: 10px; /* menos espacio entre cuadros */
+  max-width: 1200px; /* ancho mayor */
+  margin: 20px auto;
+  padding: 10px;
+}
+
+.grid-apartados .item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 10px;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+}
+
+.grid-apartados .item img {
+  width: 100%;      /* ocupa todo el ancho del card */
+  height: 200px;    /* altura uniforme */
+  object-fit: cover; /* mantiene proporción y recorta lo que sobra */
+  border-radius: 6px;
+  margin-bottom: 10px;
+}
+
+.grid-apartados .item button {
+  padding: 10px 16px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.grid-apartados .item button:hover {
+  background-color: #0056b3;
+}
+
+/* Responsive: en pantallas pequeñas se ajusta a 2 o 1 columna */
+@media (max-width: 1024px) {
+  .grid-apartados {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+}
+
+@media (max-width: 600px) {
+  .grid-apartados {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+}
+
+
+
+/* Grid de apartados limpio */
+.grid-apartados {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* 2 cards por fila */
+  gap: 10px; /* espacio entre cards */
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 10px;
+}
+
+.grid-apartados .item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 10px;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+}
+
+.grid-apartados .item img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 6px;
+  margin-bottom: 10px;
+}
+
+.grid-apartados .item button {
+  padding: 10px 16px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.grid-apartados .item button:hover {
+  background-color: #0056b3;
+}
+
+/* Responsive: en móvil 1 card por fila */
+@media (max-width: 768px) {
+  .grid-apartados {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Grid de apartados con 2 primeros horizontales y el resto vertical */
+.grid-apartados {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* 2 columnas */
+  grid-auto-rows: auto; /* filas automáticas según contenido */
+  gap: 10px; /* separación entre cards */
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 10px;
+}
+
+/* Los 2 primeros cards ocupan cada uno 1 columna (lado a lado) */
+.grid-apartados .item:nth-child(1),
+.grid-apartados .item:nth-child(2) {
+  grid-column: span 1;
+}
+
+/* Los siguientes 6 cards ocupan 1 columna cada uno (vertical) */
+.grid-apartados .item:nth-child(n+3):nth-child(-n+8) {
+  grid-column: span 2; /* ocupa toda la fila, se ve debajo */
+}
+
+/* Estilos de los items */
+.grid-apartados .item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 10px;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+}
+
+.grid-apartados .item img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 6px;
+  margin-bottom: 10px;
+}
+
+.grid-apartados .item button {
+  padding: 10px 16px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.grid-apartados .item button:hover {
+  background-color: #0056b3;
+}
+
+/* Responsive: en móviles todos ocupan 1 columna */
+@media (max-width: 768px) {
+  .grid-apartados {
+    grid-template-columns: 1fr;
+  }
+  .grid-apartados .item:nth-child(n+3):nth-child(-n+8) {
+    grid-column: span 1;
+  }
+}
+/* Grid de apartados */
+.grid-apartados {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* 2 columnas por defecto */
+  gap: 10px; 
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 10px;
+}
+
+/* Estilos de los items */
+.grid-apartados .item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 10px;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+}
+
+.grid-apartados .item img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 6px;
+  margin-bottom: 10px;
+}
+
+.grid-apartados .item button {
+  padding: 10px 16px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.grid-apartados .item button:hover {
+  background-color: #0056b3;
+}
+
+/* Responsive: en móviles 2 columnas horizontales */
+@media (max-width: 768px) {
+  .grid-apartados {
+    grid-template-columns: repeat(2, 1fr); /* 2 columnas en móvil */
+    gap: 10px;
+  }
+}

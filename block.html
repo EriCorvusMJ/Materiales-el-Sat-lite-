@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bloques - ConstruMateriales</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <h1>Block de Figura</h1>
+    <nav>
+      <a href="index.html">🏠 Volver a inicio</a>
+    </nav>
+  </header>
+
+<!-- Apartado de 12 cuadritos -->
+<section class="grid-apartados">
+  
+  <div class="item">
+  <h3>Block Estrella Rojo</h3>
+  <img src="images/Block 1.jpg" alt="Block Estrella">
+  <button onclick="abrirModal()">Ver más</button>
+</div>
+
+<!-- Modal oculto -->
+<div id="miModal" class="modal">
+  <div class="modal-contenido">
+    <span class="cerrar" onclick="cerrarModal()">&times;</span>
+    
+    <h1>Block Estrella Amarillo</h1>
+    <img src="images/Block 4.jpg" alt="Block Estrella Amarillo" width="250" style="display:block; margin:0 auto 20px;">
+    
+    <h2>Descripción</h2>
+    <p>
+      El Block Estrella Amarillo es ideal para construcciones resistentes y de alta durabilidad. 
+      Su color distintivo lo hace perfecto para proyectos donde la estética es importante, además 
+      de brindar un acabado único en muros y bardas.
+    </p>
+
+    <h2>Características</h2>
+    <ul>
+      <li>Medidas: 40 x 20 x 15 cm</li>
+      <li>Peso aproximado: 12 kg</li>
+      <li>Alta resistencia a la compresión</li>
+      <li>Color amarillo distintivo</li>
+    </ul>
+
+    <h2>Usos recomendados</h2>
+    <p>
+      Construcción de bardas, muros estructurales, fachadas con diseño especial y 
+      proyectos arquitectónicos decorativos.
+    </p>
+  </div>
+</div>
+
+<style>
+/* Estilos para modal */
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 1000;
+  left: 0; top: 0;
+  width: 100%; height: 100%;
+  background: rgba(0,0,0,0.5);
+}
+.modal-contenido {
+  background: #fff;
+  margin: 5% auto;
+  padding: 20px;
+  width: 70%;
+  border-radius: 10px;
+  max-height: 80vh;
+  overflow-y: auto; /* Scroll si el contenido es largo */
+}
+.cerrar {
+  float: right;
+  font-size: 25px;
+  cursor: pointer;
+}
+</style>
+
+<script>
+function abrirModal() {
+  document.getElementById('miModal').style.display = 'block';
+}
+function cerrarModal() {
+  document.getElementById('miModal').style.display = 'none';
+}
+</script>
+
+  <div class="item">
+  <h3>Block Estrella Amarillo</h3>
+  <img src="images/Block 4.jpg" alt="Block 4">
+  <a href="detalle-block-amarillo.html" target="_blank">
+    <button>Ver más</button>
+  </a>
+</div>
+
+  <div class="item">
+    <h3>Block 2 estrellas</h3>
+    <img src="images/Block 3.jpg" alt="Block 3">
+    <button>Ver más</button>
+  </div>
+  <div class="item">
+    <h3>Block Piedra bola de río</h3>
+    <img src="images/Block 2.jpg" alt="Block 2">
+    <button>Ver más</button>
+  </div>
+  <div class="item">
+    <h3>Block 5</h3>
+    <img src="images/Block 5.jpg" alt="Block 5">
+    <button>Ver más</button>
+  </div>
+  <div class="item">
+    <h3>Block </h3>
+    <img src="images/Block 6.jpg" alt="Block 6">
+    <button>Ver más</button>
+  </div>
+  <div class="item">
+    <h3>Block 7</h3>
+    <img src="images/block7.jpg" alt="Block 7">
+    <button>Ver más</button>
+  </div>
+  <div class="item">
+    <h3>Block 8</h3>
+    <img src="images/block8.jpg" alt="Block 8">
+    <button>Ver más</button>
+  </div>
+  <div class="item">
+    <h3>Block 9</h3>
+    <img src="images/block9.jpg" alt="Block 9">
+    <button>Ver más</button>
+  </div>
+  <div class="item">
+    <h3>Block 10</h3>
+    <img src="images/block10.jpg" alt="Block 10">
+    <button>Ver más</button>
+  </div>
+  <div class="item">
+    <h3>Block 11</h3>
+    <img src="images/block11.jpg" alt="Block 11">
+    <button>Ver más</button>
+  </div>
+  <div class="item">
+    <h3>Block 12</h3>
+    <img src="images/block12.jpg" alt="Block 12">
+    <button>Ver más</button>
+  </div>
+</section>
+
+
+  <footer>
+    <p>&copy; 2025 ConstruMateriales. Todos los derechos reservados.</p>
+  </footer>
+</body>
+</html>
